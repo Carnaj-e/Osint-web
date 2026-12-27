@@ -1,0 +1,5 @@
+phonenumbers
+beautifulsoup4
+lxml
+aiohttp
+httpx
